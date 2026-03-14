@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SimscapeMultibodyImportXML xmlns="urn:mathworks:SimscapeMultibody:import"
+                            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                            version="2.0">
+   <Created by="Yasith Piyarathne" from="Onshape" on="02/15/26||03:01:53"
+            using="Simscape Multibody Exporter"/>
+   <ModelUnits length="centimeter" mass="pound"/>
+   <DataUnits length="meter" mass="kilogram"/>
+   <RootAssembly name="Assembly 1" uid="34278977ac1c8363ae4cc924"
+                 version="w-06ce7ea5d8ce609036222741">
+      <InstanceTree>
+         <Instance entityUid="J1D*:*4d685d23a6334871f5a1879e" name="claw handle &lt;1&gt;"
+                   uid="M5I9wE246Dfhe8HnR">
+            <Transform>
+               <Rotation>1.000000000 -0.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JSD*:*4d685d23a6334871f5a1879e" name="shaft1 &lt;2&gt;"
+                   uid="MDYNvb/n85MZSgBrs">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 -0.012114940 -0.002225118 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="RCBD*:*4d685d23a6334871f5a1879e" name="left claw &lt;1&gt;"
+                   uid="MIN6FkqUM+RaZPH7C">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000 -0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JWD*:*4d685d23a6334871f5a1879e" name="pole1 &lt;1&gt;"
+                   uid="MjfFoetiR8IVxGeJ2">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000 -0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="REBD*:*4d685d23a6334871f5a1879e" name="right claw &lt;1&gt;"
+                   uid="MlBTYXBTWuIaeeaa2">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000 -0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JHD*:*4d685d23a6334871f5a1879e" grounded="true" name="base &lt;1&gt;"
+                   uid="MnsHFCpe2PIq4XYBM">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JKD*:*4d685d23a6334871f5a1879e" name="paltform &lt;1&gt;"
+                   uid="MqNYnmEQcDd9ZCoY/">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JwD*:*4d685d23a6334871f5a1879e" name="arm hanle &lt;1&gt;"
+                   uid="MtQ8ccEaJ5Xo2lPP0">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JeD*:*4d685d23a6334871f5a1879e" name="pole2 &lt;1&gt;"
+                   uid="MwC3X6zoAbniTaAxv">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JSD*:*4d685d23a6334871f5a1879e" name="shaft1 &lt;1&gt;"
+                   uid="MyrhlboysZBCJduNd">
+            <Transform>
+               <Rotation>1.000000000 -0.000000000 -0.000000000 0.000000000 1.000000000 -0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>-0.006031813 0.013596564 -0.032866895 </Translation>
+            </Transform>
+         </Instance>
+      </InstanceTree>
+      <Constraints/>
+      <Joints>
+         <Revolute name="BaseJoin">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MnsHFCpe2PIq4XYBM</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 -0.000000000 0.000000000 -1.000000000 -0.000000000 0.000000000 0.000000000 -1.000000000 </Rotation>
+                  <Translation>0.000000000 0.000000000 0.015000000 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MqNYnmEQcDd9ZCoY/</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 </Rotation>
+                  <Translation>0.000000000 0.000000000 0.015000000 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Revolute2">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MqNYnmEQcDd9ZCoY/</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 -1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.014000000 0.000000000 0.045000000 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MyrhlboysZBCJduNd</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 -1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.014000000 0.000000000 0.045000000 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Join1">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MqNYnmEQcDd9ZCoY/</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 1.000000000 1.000000000 -0.000000000 -0.000000000 0.000000000 1.000000000 -0.000000000 </Rotation>
+                  <Translation>0.010000000 0.000000000 0.045000000 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MjfFoetiR8IVxGeJ2</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 </Rotation>
+                  <Translation>0.010000000 0.000000000 0.045000000 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Join2">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MjfFoetiR8IVxGeJ2</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 1.000000000 1.000000000 -0.000000000 -0.000000000 0.000000000 1.000000000 -0.000000000 </Rotation>
+                  <Translation>-0.010000000 -0.025711504 0.075641778 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MwC3X6zoAbniTaAxv</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.010000000 -0.025711504 0.075641778 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Revolute5">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MwC3X6zoAbniTaAxv</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 -1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.014000000 -0.025711504 0.075641778 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MDYNvb/n85MZSgBrs</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 -1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.014000000 0.000000000 0.045000000 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Join4">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MwC3X6zoAbniTaAxv</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 -1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.014000000 0.008929512 0.095641778 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MtQ8ccEaJ5Xo2lPP0</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>0.000000000 0.000000000 -1.000000000 1.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 </Rotation>
+                  <Translation>-0.014000000 0.008929512 0.095641778 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Join5">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>MtQ8ccEaJ5Xo2lPP0</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 -0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 1.000000000 -0.000000000 </Rotation>
+                  <Translation>0.000000000 0.023929512 0.095641778 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>M5I9wE246Dfhe8HnR</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 -0.000000000 0.000000000 0.000000000 0.000000000 -1.000000000 0.000000000 1.000000000 0.000000000 </Rotation>
+                  <Translation>0.000000000 0.023929512 0.095641778 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Join6Right">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>M5I9wE246Dfhe8HnR</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+                  <Translation>-0.003000000 0.035929512 0.098141778 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MIN6FkqUM+RaZPH7C</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+                  <Translation>-0.003000000 0.035929512 0.098141778 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+         <Revolute name="Join6Left">
+            <BaseFrame>
+               <InstancePath>
+                  <Uid>M5I9wE246Dfhe8HnR</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+                  <Translation>0.003000000 0.035929512 0.098141778 </Translation>
+               </Transform>
+            </BaseFrame>
+            <FollowerFrame>
+               <InstancePath>
+                  <Uid>MlBTYXBTWuIaeeaa2</Uid>
+               </InstancePath>
+               <Transform>
+                  <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+                  <Translation>0.003000000 0.035929512 0.098141778 </Translation>
+               </Transform>
+            </FollowerFrame>
+         </Revolute>
+      </Joints>
+   </RootAssembly>
+   <Assemblies/>
+   <Parts>
+      <Part name="base" uid="JHD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.104968465</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.006287879 </CenterOfMass>
+            <Inertia>0.000026220 0.000026220 0.000048389 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="base.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.929411765" g="0.811764706" r="0.615686275"/>
+            <Diffuse a="1.000000000" b="0.929411765" g="0.811764706" r="0.615686275"/>
+            <Specular a="1.000000000" b="0.929411765" g="0.811764706" r="0.615686275"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="paltform" uid="JKD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.0851805729</Mass>
+            <CenterOfMass>-0.000000000 0.000000000 0.023624910 </CenterOfMass>
+            <Inertia>0.000015803 0.000016491 0.000025808 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="paltform.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.478431373" g="0.572549020" r="0.882352941"/>
+            <Diffuse a="1.000000000" b="0.478431373" g="0.572549020" r="0.882352941"/>
+            <Specular a="1.000000000" b="0.478431373" g="0.572549020" r="0.882352941"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="shaft1" uid="JSD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.00593761012</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.045000000 </CenterOfMass>
+            <Inertia>0.000000074 0.000000425 0.000000425 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="shaft1.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Diffuse a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Specular a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="pole1" uid="JWD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.0161510176</Mass>
+            <CenterOfMass>0.000000000 -0.012855752 0.060320889 </CenterOfMass>
+            <Inertia>0.000003238 0.000002822 0.000002380 0.000001256 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="pole1.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Diffuse a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Specular a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="pole2" uid="JeD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.0170690176</Mass>
+            <CenterOfMass>0.000000000 -0.008390996 0.085641778 </CenterOfMass>
+            <Inertia>0.000003261 0.000003211 0.000004497 -0.000001114 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="pole2.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.952941176" g="0.886274510" r="0.768627451"/>
+            <Diffuse a="1.000000000" b="0.952941176" g="0.886274510" r="0.768627451"/>
+            <Specular a="1.000000000" b="0.952941176" g="0.886274510" r="0.768627451"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="arm hanle" uid="JwD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.0174742144</Mass>
+            <CenterOfMass>-0.000000001 0.011836889 0.095641772 </CenterOfMass>
+            <Inertia>0.000000881 0.000000981 0.000001298 0.000000000 -0.000000001 -0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="arm hanle.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.003921569" g="0.713725490" r="0.980392157"/>
+            <Diffuse a="1.000000000" b="0.003921569" g="0.713725490" r="0.980392157"/>
+            <Specular a="1.000000000" b="0.003921569" g="0.713725490" r="0.980392157"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="claw handle" uid="J1D*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.00356345986</Mass>
+            <CenterOfMass>0.000000000 0.028898521 0.095641778 </CenterOfMass>
+            <Inertia>0.000000072 0.000000075 0.000000092 0.000000000 -0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="claw handle.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.929411765" g="0.811764706" r="0.615686275"/>
+            <Diffuse a="1.000000000" b="0.929411765" g="0.811764706" r="0.615686275"/>
+            <Specular a="1.000000000" b="0.929411765" g="0.811764706" r="0.615686275"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="left claw" uid="RCBD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.000455466291</Mass>
+            <CenterOfMass>-0.004743198 0.044179048 0.095641778 </CenterOfMass>
+            <Inertia>0.000000016 0.000000003 0.000000018 0.000000000 0.000000000 -0.000000002 </Inertia>
+         </MassProperties>
+         <GeometryFile name="left claw.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Diffuse a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Specular a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="right claw" uid="REBD*:*4d685d23a6334871f5a1879e">
+         <ModelUnits length="centimeter" mass="pound"/>
+         <MassProperties>
+            <Mass>0.000455466291</Mass>
+            <CenterOfMass>0.004743198 0.044179048 0.095641778 </CenterOfMass>
+            <Inertia>0.000000016 0.000000003 0.000000018 0.000000000 0.000000000 0.000000002 </Inertia>
+         </MassProperties>
+         <GeometryFile name="right claw.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Diffuse a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Specular a="1.000000000" b="0.705882353" g="0.380392157" r="0.231372549"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+   </Parts>
+</SimscapeMultibodyImportXML>

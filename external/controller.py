@@ -73,6 +73,9 @@ eng = matlab.engine.start_matlab()
 print("Loading Simulink model...")
 eng.load_system('Assembly1', nargout=0)
 
+print("Loading Dashboard...")
+eng.open_system('Assembly1/DashboardSubsystem', nargout=0)
+
 print("Starting simulation...")
 eng.set_param('Assembly1', 'SimulationCommand', 'start', nargout=0)
 
